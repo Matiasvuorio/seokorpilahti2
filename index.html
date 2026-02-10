@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SEO Korpilahti</title>
+<link rel="stylesheet" href="style.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<div id="fb-root"></div>
+<script async defer crossorigin="anonymous" src="https://connect.facebook.net/fi_FI/sdk.js#xfbml=1&version=v17.0" nonce="YOUR_NONCE"></script>
+</head>
+<body>
+
+<header>
+  <nav>
+    <ul>
+      <li class="logo">
+        <a href="#">
+          <img src="seokorpialahtilogo.png" alt="SEO Korpilahti logo" />
+        </a>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="background">
+    <h1>Huoltoasema Korpilahden sydämessä</h1>
+    <p>Polttoaineet, lounas ja kahvila – tervetuloa!</p>
+  </div>
+</section>
+
+<section id="tarjoukset">
+  <div class="container">
+    <h2>Ajankohtaiset tarjoukset</h2>
+    <p class="offers-intro">
+      Tästä näet ajankohtaiset tarjoustuotteet ja kampanjapäivät.
+      Kysy lisää myymälästä tai soita <a href="tel:0408347797">040 834 7797</a>.
+    </p>
+
+    <div class="offers-grid">
+      <article class="offer-card">
+        <div class="offer-badge">Viikon tarjous</div>
+        <h3>Kahvi &amp; pulla</h3>
+        <p>2,90 € / setti</p>
+        <p class="offer-note">Voimassa ma–pe klo 8–14.</p>
+      </article>
+
+      <article class="offer-card">
+        <div class="offer-badge offer-badge--alt">Päivän tarjous</div>
+        <h3>Lounaspassi</h3>
+        <p>Syö 9 lounasta, 10. lounas veloituksetta.</p>
+        <p class="offer-note">Passi saatavilla kassalta.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="lounas">
+  <div class="container">
+    <h2>Lounaslista</h2>
+    <p class="price">Buffet-lounas 13,90 €/hlö (sis. ALV 25,5 %).</p>
+    <div id="menu-text"></div>
+  </div>
+</section>
+
+<section id="meista">
+  <div class="container">
+    <h2>Meistä</h2>
+    <p>SEO Korpilahti on alueen monipuolinen huoltoasema ja rautakauppa. Polttoaineet SEO:n automaatilta ja myymälästämme löydät laajan valikoiman tarvikkeita joka tarpeeseen sekä herkulliset lounaat noutopöydästä ja vaihtuvat pikkusuolaiset vitriinistä.</p>
+    <p>Lisätiedot ja tilaukset: puh. 040 834 7797. Tervetuloa tutustumaan valikoimaamme osoitteessa Petäjävedentie 1!</p>
+
+    <h3>Aukioloajat</h3>
+    <div id="opening-hours" class="hours"></div>
+  </div>
+</section>
+
+<section id="yhteydenotto">
+  <div class="container form-container">
+    <h2>Pyydä tarjous pitopalvelusta</h2>
+    <form action="https://formspree.io/f/YOUR_FORMSPREE_URL" method="POST" class="contact-form">
+      <div class="form-grid">
+        <div class="field">
+          <label for="name">Nimi *</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Sähköposti *</label>
+          <input type="email" id="email" name="_replyto" required>
+        </div>
+
+        <div class="field">
+          <label for="phone">Puhelin</label>
+          <input type="tel" id="phone" name="phone">
+        </div>
+
+        <div class="field field-full">
+          <label for="message">Lisätiedot</label>
+          <textarea id="message" name="message"></textarea>
+        </div>
+      </div>
+      <input type="hidden" name="_subject" value="Pitopalvelutarjouspyyntö">
+      <button type="submit" class="btn btn-primary">Lähetä</button>
+    </form>
+  </div>
+</section>
+
+<section id="facebook">
+  <div class="container">
+    <h2>Seuraa meitä Facebookissa</h2>
+    <div class="fb-wrap">
+      <div id="fb-page"
+           class="fb-page"
+           data-href="https://www.facebook.com/seokorpilahti/?locale=fi_FI"
+           data-tabs="timeline"
+           data-width="800"
+           data-height="700"
+           data-small-header="false"
+           data-adapt-container-width="false"
+           data-hide-cover="false"
+           data-show-facepile="true">
+        <blockquote cite="https://www.facebook.com/seokorpilahti/?locale=fi_FI" class="fb-xfbml-parse-ignore">
+          <a href="https://www.facebook.com/seokorpilahti/?locale=fi_FI">SEO Korpilahti</a>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+<footer id="site-footer">
+  <div class="container footer__inner">
+    <img class="footer__logo" src="seokorpialahtilogo.png" alt="SEO Korpilahti" loading="lazy" />
+    <p class="footer__address">Petäjävedentie 1, 41800 Korpilahti</p>
+    <p class="footer__phone"><a href="tel:0408347797">040 834 7797</a></p>
+
+    <div class="footer__cta">
+      <a class="btn btn-primary" href="tel:0408347797">Soita</a>
+      <a class="btn btn-secondary" href="https://maps.google.com/?q=Petäjävedentie+1,+Korpilahti" target="_blank" rel="noopener">Kartta</a>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <p>© 2025 SEO Korpilahti</p>
+      <a class="footer__top" href="#top" aria-label="Takaisin sivun alkuun">Ylös ↑</a>
+    </div>
+  </div>
+</footer>
+
+<div id="fb-root"></div>
+<script async defer crossorigin="anonymous"
+  src="https://connect.facebook.net/fi_FI/sdk.js#xfbml=1&version=v17.0"></script>
+
+<!-- Dynaaminen leveyden säätö + re-parse -->
+<script>
+  (function () {
+    function clamp(n, min, max){ return Math.max(min, Math.min(max, n)); }
+
+    function renderFb() {
+      var cont = document.querySelector('#facebook .container');
+      var page = document.getElementById('fb-page');
+      if (!cont || !page) return;
+
+      // Laske toivottu leveys: kontin leveys, rajattu 320–1100 px
+      var w = clamp(cont.clientWidth - 40, 320, 1100); // pieni marginaalivara
+      page.setAttribute('data-width', String(w));
+
+      // Parsitaan nimenomaan #facebook-osio uudelleen
+      if (window.FB && FB.XFBML && typeof FB.XFBML.parse === 'function') {
+        FB.XFBML.parse(document.getElementById('facebook'));
+      }
+    }
+
+    // Kun SDK valmis
+    window.fbAsyncInit = function() { renderFb(); };
+
+    // Kun DOM valmis (varmistus)
+    document.addEventListener('DOMContentLoaded', renderFb);
+
+    // Reagoidaan koon muutoksiin
+    var to;
+    window.addEventListener('resize', function(){
+      clearTimeout(to);
+      to = setTimeout(renderFb, 200);
+    });
+  })();
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.2/papaparse.min.js"></script>
+
+<script>
+  const lunchCsvUrl = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSHiXKZxhH9bkkUacBH7h-2t2EDP5td_Tw1KT3h668TC1R0m6eQLbVeAZ-4LYOvMkazQKxczw9C932p/pub?output=csv';
+  const weekdays = ['Sunnuntai','Maanantai','Tiistai','Keskiviikko','Torstai','Perjantai','Lauantai'];
+  const todayName = weekdays[new Date().getDay()];
+  const daysOrder = ['Maanantai','Tiistai','Keskiviikko','Torstai','Perjantai','Lauantai','Sunnuntai'];
+
+  Papa.parse(lunchCsvUrl, {
+    download: true,
+    header: false,
+    skipEmptyLines: true,
+    complete: ({ data }) => {
+      const headerIndex = data.findIndex(r => r[0]?.trim() === 'Päivä' && r[1]?.trim() === 'Menu');
+      if (headerIndex < 0) return;
+      const rows = data.slice(headerIndex + 1).filter(r => r[0]?.trim());
+      const groups = rows.reduce((acc, [day, menu]) => {
+        const d = (day || '').trim();
+        acc[d] = acc[d] || [];
+        acc[d].push((menu || '').trim());
+        return acc;
+      }, {});
+      let html = '';
+      daysOrder.forEach(day => {
+        if (groups[day]) {
+          const isToday = (day === todayName);
+          html += `<div class="menu-block${isToday ? ' today' : ''}">`;
+          html += `<h3 class="menu-day">${day}</h3>`;
+          html += `<div class="menu-items">`;
+          groups[day].forEach(item => {
+            html += `<p class="menu-item">${item}</p>`;
+          });
+          html += `</div></div>`;
+        }
+      });
+      const target = document.getElementById('menu-text');
+      if (target) target.innerHTML = html;
+    }
+  });
+</script>
+
+<script>
+  const hoursCsvUrl = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRSMPbkNLmq4s_aErEb9Br7LZIgKnlXZY_BNPlEWV6_k-k3reGlWh1fxGtireboB2Edj8bBfFqUXBiM/pub?gid=0&single=true&output=csv';
+  const daysOrderHours = ['Maanantai','Tiistai','Keskiviikko','Torstai','Perjantai','Lauantai','Sunnuntai'];
+
+  Papa.parse(hoursCsvUrl, {
+    download: true,
+    header: true,
+    skipEmptyLines: true,
+    complete: ({ data }) => {
+      const byDay = Object.fromEntries(daysOrderHours.map(d => [d, null]));
+      data.forEach(r => {
+        const d = (r.Paiva || '').trim();
+        if (byDay.hasOwnProperty(d)) {
+          byDay[d] = { open: (r.Auki || '').trim(), close: (r.Kiinni || '').trim(), note: (r.Huom || '').trim() };
+        }
+      });
+
+      let html = '<div class="hours-simple">';
+      daysOrderHours.forEach(d => {
+        const row = byDay[d];
+        const isToday = d === todayName;
+        const time = row && row.open && row.close ? `${row.open}–${row.close}` : 'Suljettu';
+        const note = row && row.note ? ` <span class="note">(${row.note})</span>` : '';
+        html += `
+          <div class="h-row${isToday ? ' today' : ''}">
+            <span class="h-day">${d}</span>
+            <span class="h-time">${time}${note}</span>
+          </div>`;
+      });
+      html += '</div>';
+
+      const container = document.getElementById('opening-hours');
+      if (container) container.innerHTML = html;
+    }
+  });
+</script>
+<script>
+  (function () {
+    function renderFb() {
+      const cont = document.querySelector('#facebook .container');
+      const page = document.querySelector('#facebook .fb-page');
+      if (!cont || !page) return;
+
+      // Aseta leveys kontista pikseleinä
+      const w = Math.max(320, cont.clientWidth);
+      page.setAttribute('data-width', String(w));
+
+      // Pyydä FB:tä parsimaan uudelleen tämä osio
+      if (window.FB && FB.XFBML && typeof FB.XFBML.parse === 'function') {
+        FB.XFBML.parse(document.getElementById('facebook'));
+      }
+    }
+
+    // Kun SDK on ladattu, se kutsuu fbAsyncInit:iä – varmistetaan uudelleenrenderöinti
+    window.fbAsyncInit = function() {
+      renderFb();
+    };
+
+    // Renderöi myös, kun DOM valmis ja kun ikkuna kokoa muutetaan
+    document.addEventListener('DOMContentLoaded', renderFb);
+    window.addEventListener('resize', (() => {
+      let t; 
+      return () => { clearTimeout(t); t = setTimeout(renderFb, 150); };
+    })());
+  })();
+</script>
+</body>
+</html>
